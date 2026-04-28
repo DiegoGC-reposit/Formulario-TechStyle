@@ -1,0 +1,120 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@400;700&display=swap');
+
+body {
+    background-color: #0d1117;
+    color: #c9d1d9;
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px 20px;
+}
+
+#contenedor-formulario {
+    background-color: #161b22;
+    padding: 40px;
+    border-radius: 12px;
+    border: 1px solid #30363d;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.7);
+    width: 100%;
+    max-width: 550px; /* Tamaño ideal para lectura vertical */
+}
+
+h1 {
+    font-family: 'Fira Code', monospace;
+    color: #58a6ff;
+    text-align: center;
+    font-size: 1.8rem;
+    margin-top: 0;
+    margin-bottom: 35px;
+    text-transform: uppercase;
+    letter-spacing: -1px;
+}
+
+/* LA CLAVE: Bloques que ocupan todo el ancho para forzar el descenso */
+.campo-grupo {
+    width: 100%; 
+    margin-bottom: 25px;
+    display: block; /* Cambiamos a block para asegurar que baje */
+}
+
+label {
+    display: block; /* Etiqueta arriba */
+    font-family: 'Fira Code', monospace;
+    margin-bottom: 10px;
+    font-size: 0.85rem;
+    color: #8b949e;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+textarea {
+    display: block; /* Campo abajo */
+    background-color: #0d1117;
+    color: #c9d1d9;
+    border: 1px solid #30363d;
+    border-radius: 8px;
+    padding: 14px;
+    font-size: 1rem;
+    width: 100%; /* Ocupa todo el contenedor */
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Efecto neón al escribir */
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #58a6ff;
+    box-shadow: 0 0 10px rgba(88, 166, 255, 0.2);
+}
+
+/* Checkboxes horizontales abajo del textarea */
+.opciones-interes {
+    display: flex;
+    flex-wrap: wrap; /* Fluyen hacia la derecha y bajan si no caben */
+    gap: 15px;
+    background-color: #0d1117;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #30363d;
+    margin-top: 10px;
+}
+
+.opciones-interes label {
+    display: inline-flex;
+    align-items: center;
+    font-family: 'Inter', sans-serif;
+    text-transform: none;
+    margin-bottom: 0;
+    cursor: pointer;
+    color: #c9d1d9;
+}
+
+.opciones-interes input[type="checkbox"] {
+    margin-right: 8px;
+    accent-color: #238636;
+}
+
+button[type="submit"] {
+    display: block;
+    width: 100%;
+    background-color: #238636;
+    color: #ffffff;
+    border: 1px solid #2ea043;
+    padding: 18px;
+    border-radius: 8px;
+    font-family: 'Fira Code', monospace;
+    font-size: 1.2rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: all 0.3s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: #2ea043;
+    box-shadow: 0 0 20px rgba(46, 160, 67, 0.4);
+    transform: translateY(-2px);
+}
